@@ -19,7 +19,7 @@
 
 <img src="./assets/products.svg" width="100%" alt="LPU LIVE, BOKKI TOKKI, agent-lab, Track Buddy" />
 
-<sub>**[LPU LIVE](https://github.com/learnershakil/lpulive-react-native)** — 20,000+ DAU (18,790+ Android · 1,850+ iOS) · **[BOKKI TOKKI](https://github.com/learnershakil/Bokki-Tokki)** — 3+ outlets, 100+ minimum and 150–200 average orders/outlet/day · **[agent-lab](https://github.com/learnershakil/agent-lab)** — ★18 · **[Track Buddy](https://github.com/learnershakil/track-buddy)** — deployed, 100+ DAU.</sub>
+<sub><b><a href="https://github.com/learnershakil/lpulive-react-native">LPU LIVE</a></b> — 20,000+ DAU (18,790+ Android · 1,850+ iOS) · <b><a href="https://github.com/learnershakil/Bokki-Tokki">BOKKI TOKKI</a></b> — 3+ outlets, 100+ minimum and 150–200 average orders/outlet/day · <b><a href="https://github.com/learnershakil/agent-lab">agent-lab</a></b> — ★18 · <b><a href="https://github.com/learnershakil/track-buddy">Track Buddy</a></b> — deployed, 100+ DAU.</sub>
 
 <img src="./assets/constellation.svg" width="100%" alt="Skill constellation" />
 
@@ -28,7 +28,7 @@
 
 <img src="./assets/capstones.svg" width="100%" alt="Ten capstone systems" />
 
-<sub>Full-stack: **[CHRONOS](https://github.com/learnershakil/chronos-workspace)** · **[AETHER](https://github.com/learnershakil/aether)** · **[OLYMPUS](https://github.com/learnershakil/olympus-exchange)** &nbsp;|&nbsp; AI/ML: **[PROMETHEUS](https://github.com/learnershakil/prometheus-slm)** · **[ATLAS](https://github.com/learnershakil/atlas-recommender)** · **[ORACLE](https://github.com/learnershakil/oracle-ai-platform)** · **[HELIOS](https://github.com/learnershakil/helios-world-model)** &nbsp;|&nbsp; Cybersecurity: **[Hardware Implant](https://github.com/learnershakil/hardware-implant)** · **[Zero-Day Chain](https://github.com/learnershakil/zero-day-exploit-chain)** · **[APT Defense](https://github.com/learnershakil/apt-defense)**</sub>
+<sub>Full-stack: <b><a href="https://github.com/learnershakil/chronos-workspace">CHRONOS</a></b> · <b><a href="https://github.com/learnershakil/aether">AETHER</a></b> · <b><a href="https://github.com/learnershakil/olympus-exchange">OLYMPUS</a></b> &nbsp;|&nbsp; AI/ML: <b><a href="https://github.com/learnershakil/prometheus-slm">PROMETHEUS</a></b> · <b><a href="https://github.com/learnershakil/atlas-recommender">ATLAS</a></b> · <b><a href="https://github.com/learnershakil/oracle-ai-platform">ORACLE</a></b> · <b><a href="https://github.com/learnershakil/helios-world-model">HELIOS</a></b> &nbsp;|&nbsp; Cybersecurity: <b><a href="https://github.com/learnershakil/hardware-implant">Hardware Implant</a></b> · <b><a href="https://github.com/learnershakil/zero-day-exploit-chain">Zero-Day Chain</a></b> · <b><a href="https://github.com/learnershakil/apt-defense">APT Defense</a></b></sub>
 
 <a name="library"></a>
 <img src="./assets/section-03.svg" width="100%" alt="The library" />
@@ -37,11 +37,11 @@
 
 <div align="center">
 
-**[📚 Full-Stack Master Notes](https://github.com/learnershakil/fullstack-notes)** — 53 modules · 553 parts
+<b><a href="https://github.com/learnershakil/fullstack-notes">📚 Full-Stack Master Notes</a></b> — 53 modules · 553 parts
 &nbsp;·&nbsp;
-**[🤖 AI/ML Master Notes](https://github.com/learnershakil/ai-ml-notes)** — 122 modules · 1,243 parts
+<b><a href="https://github.com/learnershakil/ai-ml-notes">🤖 AI/ML Master Notes</a></b> — 122 modules · 1,243 parts
 &nbsp;·&nbsp;
-**[🛡 Cybersecurity Master Notes](https://github.com/learnershakil/cybersecurity-notes)** — 132 modules · 1,618 parts
+<b><a href="https://github.com/learnershakil/cybersecurity-notes">🛡 Cybersecurity Master Notes</a></b> — 132 modules · 1,618 parts
 
 </div>
 
@@ -51,12 +51,12 @@
 <img src="./assets/city.svg" width="100%" alt="Contribution city — yellow buildings are the most recently updated repos" />
 
 <div align="center"><sub>🟨 Most recent:
-**[cybersecurity-notes](https://github.com/learnershakil/cybersecurity-notes)** ·
-**[fullstack-notes](https://github.com/learnershakil/fullstack-notes)** ·
-**[apt-defense](https://github.com/learnershakil/apt-defense)** ·
-**[zero-day-exploit-chain](https://github.com/learnershakil/zero-day-exploit-chain)** ·
-**[hardware-implant](https://github.com/learnershakil/hardware-implant)** ·
-**[helios-world-model](https://github.com/learnershakil/helios-world-model)**
+<b><a href="https://github.com/learnershakil/cybersecurity-notes">cybersecurity-notes</a></b> ·
+<b><a href="https://github.com/learnershakil/fullstack-notes">fullstack-notes</a></b> ·
+<b><a href="https://github.com/learnershakil/apt-defense">apt-defense</a></b> ·
+<b><a href="https://github.com/learnershakil/zero-day-exploit-chain">zero-day-exploit-chain</a></b> ·
+<b><a href="https://github.com/learnershakil/hardware-implant">hardware-implant</a></b> ·
+<b><a href="https://github.com/learnershakil/helios-world-model">helios-world-model</a></b>
 </sub></div>
 
 <div align="center">
@@ -95,12 +95,12 @@ currently:
 
 <div align="center">
 
-**[learnershakil.me](https://learnershakil.me)** ·
-**[LinkedIn](https://www.linkedin.com/in/learnershakil)** ·
-**[X / @learnershakil](https://x.com/learnershakil)** ·
-**[Instagram](https://www.instagram.com/learnershakil)** ·
-**[YouTube](https://www.youtube.com/@learnershakil)** ·
-**[Book a meeting](https://cal.com/learnershakil)** ·
+<b><a href="https://learnershakil.me">learnershakil.me</a></b> ·
+<b><a href="https://www.linkedin.com/in/learnershakil">LinkedIn</a></b> ·
+<b><a href="https://x.com/learnershakil">X / @learnershakil</a></b> ·
+<b><a href="https://www.instagram.com/learnershakil">Instagram</a></b> ·
+<b><a href="https://www.youtube.com/@learnershakil">YouTube</a></b> ·
+<b><a href="https://cal.com/learnershakil">Book a meeting</a></b> ·
 **[learnershakil@gmail.com](mailto:learnershakil@gmail.com)**
 
 <br/>
