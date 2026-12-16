@@ -10,7 +10,7 @@
 <text x="382" y="108" text-anchor="middle" font-size="28" fill="#f2b705">◆</text>
 <text x="356" y="176" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f3ead8">BOKKI TOKKI</text>
 <text x="358" y="208" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9db3a6">Restaurant OS</text>
-<text x="358" y="252" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="bold" fill="#f2b705">150–200 orders/outlet/day</text><rect x="616" y="44" width="262" height="240" rx="18" fill="#14211b" stroke="#3d7ea6" stroke-opacity=".55" stroke-width="2"/>
+<text x="358" y="252" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="bold" fill="#f2b705">150–200 orders/outlet/day</text><rect x="616" y="44" width="262" height="240" rx="18" fill="#14211b" stroke="#3d7ea6" stroke-opacity=".55" stroke-width="2"/>
 <text x="846" y="112" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="52" font-weight="800" fill="#3d7ea6" opacity=".85">03</text>
 <circle cx="668" cy="96" r="26" fill="none" stroke="#3d7ea6" stroke-width="3"/>
 <text x="668" y="108" text-anchor="middle" font-size="28" fill="#3d7ea6">◆</text>
