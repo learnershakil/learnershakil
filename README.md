@@ -11,7 +11,7 @@
 </div>
 
 > I use Arch btw — so I build my own tools instead of paying for them.
-> Products 20,000+ people use daily, 7+ hackathons won, 17+ bootcamps
+> Products 20,000+ people use daily, 9x hackathon winner, 17+ bootcamps
 > taught, and every note I study from is public. Steal them.
 
 <a name="products"></a>
@@ -19,7 +19,7 @@
 
 <img src="./assets/products.svg" width="100%" alt="LPU LIVE, BOKKI TOKKI, agent-lab, Track Buddy" />
 
-<sub><b><a href="https://github.com/learnershakil/lpulive-react-native">LPU LIVE</a></b> — 20,000+ DAU (18,790+ Android · 1,850+ iOS) · <b><a href="https://github.com/learnershakil/Bokki-Tokki">BOKKI TOKKI</a></b> — 3+ outlets, 100+ minimum and 150–200 average orders/outlet/day · <b><a href="https://github.com/learnershakil/agent-lab">agent-lab</a></b> — ★18 · <b><a href="https://github.com/learnershakil/track-buddy">Track Buddy</a></b> — deployed, 100+ DAU.</sub>
+<sub><b>LPU LIVE</b> — 20,000+ DAU (18,790+ Android · 1,850+ iOS) · <b>BOKKI TOKKI</b> — 3+ outlets, 100+ minimum and 150–200 average orders/outlet/day · <b><a href="https://github.com/learnershakil/agent-lab">agent-lab</a></b> — ★18 · <b><a href="https://github.com/learnershakil/track-buddy">Track Buddy</a></b> — deployed, 100+ DAU.</sub>
 
 <img src="./assets/constellation.svg" width="100%" alt="Skill constellation" />
 
@@ -39,7 +39,7 @@
 
 <b><a href="https://github.com/learnershakil/fullstack-notes">📚 Full-Stack Master Notes</a></b> — 53 modules · 553 parts
 &nbsp;·&nbsp;
-<b><a href="https://github.com/learnershakil/ai-ml-notes">🤖 AI/ML Master Notes</a></b> — 122 modules · 1,243 parts
+<b>🤖 AI/ML Master Notes</b> — 122 modules · 1,243 parts
 &nbsp;·&nbsp;
 <b><a href="https://github.com/learnershakil/cybersecurity-notes">🛡 Cybersecurity Master Notes</a></b> — 132 modules · 1,618 parts
 
