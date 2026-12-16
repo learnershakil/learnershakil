@@ -69,9 +69,9 @@
 
 <div align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/learnershakil/learnershakil/output/github-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/learnershakil/learnershakil/output/github-snake.svg" />
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/learnershakil/learnershakil/output/github-snake.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/learnershakil/learnershakil/snake-output/github-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/learnershakil/learnershakil/snake-output/github-snake.svg" />
+<img alt="Contribution snake" src="https://raw.githubusercontent.com/learnershakil/learnershakil/snake-output/github-snake.svg" />
 </picture>
 </div>
 
@@ -100,7 +100,6 @@ currently:
 <b><a href="https://x.com/learnershakil">X / @learnershakil</a></b> ·
 <b><a href="https://www.instagram.com/learnershakil">Instagram</a></b> ·
 <b><a href="https://www.youtube.com/@learnershakil">YouTube</a></b> ·
-<b><a href="https://cal.com/learnershakil">Book a meeting</a></b> ·
 **[learnershakil@gmail.com](mailto:learnershakil@gmail.com)**
 
 <br/>
