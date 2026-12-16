@@ -48,6 +48,16 @@ def main():
             city += (f'<circle cx="{x+w/2:.0f}" cy="{y-h-24}" r="5" fill="{AMBER}">'
                      f'<animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="-{i*0.25}s" repeatCount="indefinite"/></circle>')
     labels = " · ".join(r["name"] for r in recent)
+    # Auto-fit the RECENT line inside the card (x=48 to x=1152) so longer
+    # repo names can never overflow the border: shrink the mono font first,
+    # then ellipsize only as a last resort.
+    recent_line = f"RECENT: {labels}"
+    recent_size = 15.0
+    while recent_size > 10 and len(recent_line) * recent_size * 0.60 > 1104:
+        recent_size -= 0.5
+    if len(recent_line) * recent_size * 0.60 > 1104:
+        keep = int(1104 / (recent_size * 0.60)) - 1
+        recent_line = recent_line[:keep].rstrip(" ·") + "…"
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Contribution city — yellow buildings are the most recently updated repos">
 <rect width="1200" height="480" rx="22" fill="{INK}"/>
 <rect x="1.5" y="1.5" width="1197" height="477" rx="21" fill="none" stroke="{EM}" stroke-opacity=".45" stroke-width="2"/>
@@ -55,7 +65,7 @@ def main():
 <text x="48" y="118" font-family="{SANS}" font-size="50" font-weight="800" fill="{CREAM}">{total} public repos.</text>
 <text x="48" y="156" font-family="{SANS}" font-size="20" fill="{MUT}">Yellow = most recently updated · height = stars · refreshes daily</text>
 {city}
-<text x="48" y="448" font-family="{MONO}" font-size="15" fill="{AMBER}">RECENT: {labels}</text>
+<text x="48" y="448" font-family="{MONO}" font-size="{recent_size:g}" fill="{AMBER}">{recent_line}</text>
 </svg>'''
     out = os.path.join(os.path.dirname(__file__), "..", "..", "assets", "city.svg")
     open(out, "w").write(svg + "\n")
