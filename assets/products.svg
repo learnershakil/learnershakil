@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-label="Flagship products"><rect width="1200" height="328" rx="22" fill="#0d1512"/><rect x="1.5" y="1.5" width="1197" height="325" rx="21" fill="none" stroke="#2fa36b" stroke-opacity=".45" stroke-width="2"/><rect x="44" y="44" width="262" height="240" rx="18" fill="#14211b" stroke="#2fa36b" stroke-opacity=".55" stroke-width="2"/>
+<text x="274" y="112" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="52" font-weight="800" fill="#2fa36b" opacity=".85">01</text>
+<circle cx="96" cy="96" r="26" fill="none" stroke="#2fa36b" stroke-width="3"/>
+<text x="96" y="108" text-anchor="middle" font-size="28" fill="#2fa36b">◆</text>
+<text x="70" y="176" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f3ead8">LPU LIVE</text>
+<text x="72" y="208" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9db3a6">Campus platform</text>
+<text x="72" y="252" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="bold" fill="#f2b705">20,000+ DAU</text><rect x="330" y="44" width="262" height="240" rx="18" fill="#14211b" stroke="#f2b705" stroke-opacity=".55" stroke-width="2"/>
+<text x="560" y="112" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="52" font-weight="800" fill="#f2b705" opacity=".85">02</text>
+<circle cx="382" cy="96" r="26" fill="none" stroke="#f2b705" stroke-width="3"/>
+<text x="382" y="108" text-anchor="middle" font-size="28" fill="#f2b705">◆</text>
+<text x="356" y="176" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f3ead8">BOKKI TOKKI</text>
+<text x="358" y="208" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9db3a6">Restaurant OS</text>
+<text x="358" y="252" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="bold" fill="#f2b705">150–200 orders/outlet/day</text><rect x="616" y="44" width="262" height="240" rx="18" fill="#14211b" stroke="#3d7ea6" stroke-opacity=".55" stroke-width="2"/>
+<text x="846" y="112" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="52" font-weight="800" fill="#3d7ea6" opacity=".85">03</text>
+<circle cx="668" cy="96" r="26" fill="none" stroke="#3d7ea6" stroke-width="3"/>
+<text x="668" y="108" text-anchor="middle" font-size="28" fill="#3d7ea6">◆</text>
+<text x="642" y="176" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f3ead8">AGENT-LAB</text>
+<text x="644" y="208" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9db3a6">Most-starred repo</text>
+<text x="644" y="252" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="bold" fill="#f2b705">★ 18 on GitHub</text><rect x="902" y="44" width="262" height="240" rx="18" fill="#14211b" stroke="#d43d2a" stroke-opacity=".55" stroke-width="2"/>
+<text x="1132" y="112" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="52" font-weight="800" fill="#d43d2a" opacity=".85">04</text>
+<circle cx="954" cy="96" r="26" fill="none" stroke="#d43d2a" stroke-width="3"/>
+<text x="954" y="108" text-anchor="middle" font-size="28" fill="#d43d2a">◆</text>
+<text x="928" y="176" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f3ead8">TRACK BUDDY</text>
+<text x="930" y="208" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#9db3a6">Deployed &amp; daily</text>
+<text x="930" y="252" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="bold" fill="#f2b705">100+ DAU</text></svg>
