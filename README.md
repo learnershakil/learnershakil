@@ -39,7 +39,7 @@
 
 <b><a href="https://github.com/learnershakil/fullstack-notes">📚 Full-Stack Master Notes</a></b> — 53 modules · 553 parts
 &nbsp;·&nbsp;
-<b>🤖 AI/ML Master Notes</b> — 122 modules · 1,243 parts
+<b><a href="https://github.com/learnershakil/ai-ml-notes">🤖 AI/ML Master Notes</a></b> — 122 modules · 1,243 parts
 &nbsp;·&nbsp;
 <b><a href="https://github.com/learnershakil/cybersecurity-notes">🛡 Cybersecurity Master Notes</a></b> — 132 modules · 1,618 parts
 
