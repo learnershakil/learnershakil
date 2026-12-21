@@ -17,9 +17,14 @@
 <a name="products"></a>
 <img src="./assets/section-01.svg" width="100%" alt="Flagship products" />
 
-<img src="./assets/products.svg" width="100%" alt="LPU LIVE, BOKKI TOKKI, agent-lab, Track Buddy" />
+<div align="center">
+<a href="https://lpulive.lpu.in/"><img src="./assets/product-1.svg" width="24%" alt="LPU LIVE — open site" /></a>
+<a href="https://bokkitokki.in/"><img src="./assets/product-2.svg" width="24%" alt="BOKKI TOKKI — open site" /></a>
+<a href="https://github.com/learnershakil/agent-lab"><img src="./assets/product-3.svg" width="24%" alt="agent-lab — open repo" /></a>
+<a href="https://github.com/learnershakil/track-buddy"><img src="./assets/product-4.svg" width="24%" alt="Track Buddy — open repo" /></a>
+</div>
 
-<sub><b>LPU LIVE</b> — 20,000+ DAU (18,790+ Android · 1,850+ iOS) · <b>BOKKI TOKKI</b> — 3+ outlets, 100+ minimum and 150–200 average orders/outlet/day · <b><a href="https://github.com/learnershakil/agent-lab">agent-lab</a></b> — ★18 · <b><a href="https://github.com/learnershakil/track-buddy">Track Buddy</a></b> — deployed, 100+ DAU.</sub>
+<sub><b><a href="https://lpulive.lpu.in/">LPU LIVE</a></b> — 20,000+ DAU (18,790+ Android · 1,850+ iOS) · <b><a href="https://bokkitokki.in/">BOKKI TOKKI</a></b> — 3+ outlets, 100+ minimum and 150–200 average orders/outlet/day · <b><a href="https://github.com/learnershakil/agent-lab">agent-lab</a></b> — ★18 · <b><a href="https://github.com/learnershakil/track-buddy">Track Buddy</a></b> — deployed, 100+ DAU. <i>Click a card to open it.</i></sub>
 
 <img src="./assets/constellation.svg" width="100%" alt="Skill constellation" />
 
@@ -33,7 +38,11 @@
 <a name="library"></a>
 <img src="./assets/section-03.svg" width="100%" alt="The library" />
 
-<img src="./assets/library.svg" width="100%" alt="Three master curricula, free to read" />
+<div align="center">
+<a href="https://github.com/learnershakil/fullstack-notes"><img src="./assets/library-1.svg" width="32%" alt="Full-Stack Master Notes" /></a>
+<a href="https://github.com/learnershakil/ai-ml-notes"><img src="./assets/library-2.svg" width="32%" alt="AI/ML Master Notes" /></a>
+<a href="https://github.com/learnershakil/cybersecurity-notes"><img src="./assets/library-3.svg" width="32%" alt="Cybersecurity Master Notes" /></a>
+</div>
 
 <div align="center">
 
@@ -51,12 +60,12 @@
 <img src="./assets/city.svg" width="100%" alt="Contribution city — yellow buildings are the most recently updated repos" />
 
 <div align="center"><sub>🟨 Most recent:
+<b><a href="https://github.com/learnershakil/ai-ml-notes">ai-ml-notes</a></b> ·
 <b><a href="https://github.com/learnershakil/cybersecurity-notes">cybersecurity-notes</a></b> ·
 <b><a href="https://github.com/learnershakil/fullstack-notes">fullstack-notes</a></b> ·
 <b><a href="https://github.com/learnershakil/apt-defense">apt-defense</a></b> ·
 <b><a href="https://github.com/learnershakil/zero-day-exploit-chain">zero-day-exploit-chain</a></b> ·
-<b><a href="https://github.com/learnershakil/hardware-implant">hardware-implant</a></b> ·
-<b><a href="https://github.com/learnershakil/helios-world-model">helios-world-model</a></b>
+<b><a href="https://github.com/learnershakil/hardware-implant">hardware-implant</a></b>
 </sub></div>
 
 <div align="center">
