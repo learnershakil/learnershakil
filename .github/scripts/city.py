@@ -42,7 +42,10 @@ def main():
         y = 408
         col = AMBER if i < 6 else [EM, "#256b47", "#1d4d33"][i % 3]
         op = 1.0 if i < 6 else 0.85
-        city += f'<rect x="{x:.0f}" y="{y-h}" width="{w:.0f}" height="{h}" fill="{col}" opacity="{op}"/>'
+        delay = i * 0.16
+        city += (f'<rect x="{x:.0f}" y="{y-h}" width="{w:.0f}" height="{h}" fill="{col}" opacity="{op}">'
+                 f'<animate attributeName="height" values="{h};{h+26};{h}" keyTimes="0;0.5;1" dur="4.8s" begin="{delay:.2f}s" repeatCount="indefinite"/>'
+                 f'<animate attributeName="y" values="{y-h};{y-h-26};{y-h}" keyTimes="0;0.5;1" dur="4.8s" begin="{delay:.2f}s" repeatCount="indefinite"/></rect>')
         city += f'<polygon points="{x:.0f},{y-h} {x+w/2:.0f},{y-h-10} {x+w:.0f},{y-h}" fill="{CREAM}" opacity=".3"/>'
         if i < 6:
             city += (f'<circle cx="{x+w/2:.0f}" cy="{y-h-24}" r="5" fill="{AMBER}">'
