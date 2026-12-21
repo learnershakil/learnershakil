@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="AGENT-LAB">
+<rect width="300" height="300" rx="20" fill="#14211b"/>
+<rect x="2" y="2" width="296" height="296" rx="19" fill="none" stroke="#3d7ea6" stroke-opacity=".65" stroke-width="2.5">
+<animate attributeName="stroke-opacity" values=".35;.95;.35" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></rect>
+<circle cx="58" cy="62" r="27" fill="none" stroke="#3d7ea6" stroke-width="3"/>
+<rect x="50" y="54" width="16" height="16" fill="#3d7ea6" transform="rotate(45 58 62)">
+<animateTransform attributeName="transform" type="rotate" from="45 58 62" to="405 58 62" dur="7s" repeatCount="indefinite"/></rect>
+<text x="262" y="84" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="800" fill="#3d7ea6">03</text>
+<text x="34" y="168" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="800" fill="#f3ead8">AGENT-LAB</text>
+<text x="34" y="202" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9db3a6">Most-starred repo</text>
+<text x="34" y="256" font-family="'JetBrains Mono',Consolas,monospace" font-size="19" font-weight="bold" fill="#f2b705">★ 18 on GitHub</text>
+<text x="262" y="256" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="20" fill="#3d7ea6">↗<animate attributeName="opacity" values=".25;1;.25" dur="2s" begin="1.0s" repeatCount="indefinite"/></text>
+</svg>

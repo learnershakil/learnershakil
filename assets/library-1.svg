@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="340" viewBox="0 0 400 340" role="img" aria-label="FULL-STACK master notes">
+<defs><clipPath id="c"><rect width="400" height="340" rx="20"/></clipPath></defs>
+<rect width="400" height="340" rx="20" fill="#14211b"/>
+<rect x="2" y="2" width="396" height="336" rx="19" fill="none" stroke="#2fa36b" stroke-opacity=".6" stroke-width="2.5">
+<animate attributeName="stroke-opacity" values=".3;.95;.3" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></rect>
+<g clip-path="url(#c)"><rect x="-160" y="0" width="130" height="14" fill="#2fa36b">
+<animate attributeName="x" values="-160;400" dur="3.4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect y="0" width="400" height="14" fill="#2fa36b" opacity=".35"/></g>
+<text x="36" y="92" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#f3ead8">FULL-STACK</text>
+<text x="36" y="172" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="76" font-weight="800" fill="#2fa36b">53</text>
+<text x="36" y="208" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" letter-spacing="2" fill="#9db3a6">MODULES · 553 PARTS</text>
+<text x="36" y="254" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9db3a6">zero → senior systems</text>
+<text x="36" y="304" font-family="'JetBrains Mono',Consolas,monospace" font-size="18" font-weight="bold" fill="#f2b705">READ FREE <tspan>→<animate attributeName="opacity" values=".2;1;.2" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></tspan></text>
+</svg>
